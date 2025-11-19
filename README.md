@@ -4,13 +4,39 @@ A new Flutter project.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+## Fitur Aplikasi HorrorFlix
+1. Home Screen
 
-A few resources to get you started if this is your first Flutter project:
+Header dengan judul aplikasi bertema horror (menggunakan Google Fonts Creepster)
+Search bar untuk mencari film
+Filter kategori (All, Supernatural, Psychological, Thriller, Gore)
+Featured movie banner dengan gradient merah
+Grid layout untuk menampilkan daftar film
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+2. Movie Detail Screen
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Poster film ukuran besar dengan parallax effect
+Informasi lengkap: rating, kategori, tahun, durasi
+Synopsis film
+Informasi director dan cast
+Tombol "Watch Trailer" (dummy)
+Tombol favorite
+
+3. Favorites Screen
+
+Menampilkan daftar film yang difavoritkan
+Empty state ketika belum ada favorit
+Counter jumlah film favorit
+
+4. Profile Screen
+
+Avatar user dengan gradient effect
+Statistik (Favorites, Watched, Watchlist)
+Menu settings
+Tombol logout
+
+5. State Management dengan Provider
+
+Toggle favorite/unfavorite film
+Sinkronisasi state di seluruh aplikasi
+Real-time update UI
