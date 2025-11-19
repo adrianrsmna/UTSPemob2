@@ -8,9 +8,13 @@ A new Flutter project.
 1. Home Screen
 
 Header dengan judul aplikasi bertema horror (menggunakan Google Fonts Creepster)
+
 Search bar untuk mencari film
+
 Filter kategori (All, Supernatural, Psychological, Thriller, Gore)
+
 Featured movie banner dengan gradient merah
+
 Grid layout untuk menampilkan daftar film
 
 2. Movie Detail Screen
